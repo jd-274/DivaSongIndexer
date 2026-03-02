@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-            folderBrowserDialog = new FolderBrowserDialog();
             label1 = new Label();
             modsDirectoryTextBox = new TextBox();
             modsDirectoryBrowseButton = new Button();
@@ -108,7 +107,6 @@
         }
 
         #endregion
-        private FolderBrowserDialog folderBrowserDialog;
         private Label label1;
         private TextBox modsDirectoryTextBox;
         private Button modsDirectoryBrowseButton;

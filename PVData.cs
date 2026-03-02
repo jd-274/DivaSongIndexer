@@ -1,6 +1,6 @@
 ﻿namespace DivaSongIndexer;
 
-internal class PVData
+public class PVData
 {
     public int ID { get; set; }
     public string Name { get; set; }
