@@ -10,12 +10,21 @@ public partial class IndexViewerForm : Form
 
 
         //PVData[] allPVDataCollectionsFlat = mockPVDataCollection1.Concat(mockPVDataCollection2).ToArray();
-        pvDataPreviewDataGridView.DataSource = pvDataCollections;
+        pvDataPreviewDataGridView.DataSource = FlattenPVDataCollections(pvDataCollections);
     }
 
-    private PVData[] FlattenPVDataCollections(PVData[] pvDataCollections)
+    private PVData[] FlattenPVDataCollections(PVData[][] pvDataCollections)
     {
-        // TODO
+        var flatPVDataList = new List<PVData>();
+        foreach (var pvDataColl in pvDataCollections)
+        {
+            foreach (var pvData in pvDataColl)
+            {
+                flatPVDataList.Add(pvData);
+            }
+        }
+        
+        return flatPVDataList.ToArray();
     }
 
     private PVData[] GetMockPVDataCollection(int collectionSize=10)
